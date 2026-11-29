@@ -1,0 +1,129 @@
+task,predicted_answer,compression_ratio,ruler_index,max_new_tokens,question,answer_prefix,answer,n_context_tokens
+niah_single_2,: 4009172.,0.5,3090,128,,The special magic number for ad hoc-pathology mentioned in the provided text is,['4009172'],3725
+niah_single_2, 1157662.,0.5,3254,128,,The special magic number for gaudy-paddle mentioned in the provided text is,['1157662'],3726
+niah_single_2, 8031780.,0.5,3283,128,,The special magic number for likeable-paper mentioned in the provided text is,['8031780'],3724
+niah_single_2, 2975701.,0.5,3445,128,,The special magic number for shiny-everybody mentioned in the provided text is,['2975701'],3725
+niah_single_2,: 1929673.,0.5,3461,128,,The special magic number for purring-overflight mentioned in the provided text is,['1929673'],3725
+niah_single_2, 6292423.,0.5,3015,128,,The special magic number for aggressive-position mentioned in the provided text is,['6292423'],3723
+niah_single_2,: 6530541.,0.5,3316,128,,The special magic number for sore-wallaby mentioned in the provided text is,['6530541'],3724
+niah_single_2, 5437118.,0.5,3489,128,,The special magic number for daily-minnow mentioned in the provided text is,['5437118'],3724
+niah_single_2, 7076506.,0.5,3159,128,,The special magic number for noisy-thyme mentioned in the provided text is,['7076506'],3724
+niah_single_2, 1430812.,0.5,3153,128,,The special magic number for cloudy-palm mentioned in the provided text is,['1430812'],3724
+niah_single_2, 7668663.,0.5,3241,128,,The special magic number for tacit-imitation mentioned in the provided text is,['7668663'],3726
+niah_single_2, 7913081.,0.5,3250,128,,The special magic number for righteous-offense mentioned in the provided text is,['7913081'],3724
+niah_single_2, 9437374.,0.5,3390,128,,The special magic number for lowly-baby mentioned in the provided text is,['9437374'],3725
+niah_single_2, 8628891.,0.5,3289,128,,The special magic number for crazy-adjective mentioned in the provided text is,['8628891'],3724
+niah_single_2, 2561176.,0.5,3171,128,,The special magic number for absurd-error mentioned in the provided text is,['2561176'],3723
+niah_single_2, 6442241.,0.5,3329,128,,The special magic number for humorous-cutting mentioned in the provided text is,['6442241'],3724
+vt, GMLYM OIVGVW,0.5,4590,30,,"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 62251, they are: ","['GMLYM', 'OIVGV', 'CABWU', 'FFFFQ', 'NWZRM']",3785
+vt, LYYZW UHROW ELDRG XTHFD,0.5,4754,30,,"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 58354, they are: ","['LYYZW', 'XTHFD', 'NOWND', 'UHROW', 'ELDRG']",3785
+vt, VRWOV XNSLE QFETO VVMIQ,0.5,4783,30,,"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 57333, they are: ","['VRWOV', 'XNSLE', 'ZNZDF', 'QFETO', 'VVMIQ']",3786
+vt, FPJH KJJF ALQD UTQH AFLM,0.5,4945,30,,"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 50158, they are: ","['FPJHP', 'KJJIF', 'ALQDW', 'UTQHG', 'AFLMM']",3784
+vt, PMOOT DVUQG NLBCY RZSVZ HWZZJ,0.5,4961,30,,"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 76387, they are: ","['PMOOT', 'DVUQG', 'NLBCY', 'RZSVZ', 'HWZZJ']",3787
+vt, NLRRP VYCGA WOXFB VXHKD YHMCX,0.5,4515,30,,"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 66886, they are: ","['NLRRP', 'VYCGA', 'WOXFB', 'VXHKD', 'YHMCX']",3788
+vt, GRMRI WSJZX BGATL JQAEC,0.5,4816,30,,"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 75726, they are: ","['GRMRI', 'GUXUC', 'WSJZX', 'BGATL', 'JQAEC']",3783
+vt, OWDPJ FAI JKBVA,0.5,4989,30,,"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 99588, they are: ","['OWDPJ', 'RLGUJ', 'JKBVA', 'MLRRD', 'ENOZT']",3788
+vt, ZPPNW WBXZA LPQSK LFEDO,0.5,4659,30,,"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 44766, they are: ","['ZPPNW', 'WBXZA', 'OZCHA', 'LPQSK', 'LFEDO']",3785
+vt, OKPWT SIAKM CUUXL AMNEY,0.5,4653,30,,"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 68053, they are: ","['OKPWT', 'SIAKM', 'GLYFH', 'CUUXL', 'AMNEY']",3784
+vt, HQHXS ZBCTI LGNMB STJTW,0.5,4741,30,,"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 25151, they are: ","['HQHXS', 'SFMZO', 'ZBCTI', 'LGNMB', 'STJTW']",3787
+vt, KPXNE,0.5,4750,30,,"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 42711, they are: ","['KPXNE', 'KVGHZ', 'RJIKW', 'SCQUI', 'DTYKI']",3783
+vt, JDKVT WUPZI FVGEZ AFSFW LVDHZ,0.5,4890,30,,"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 27019, they are: ","['JDKVT', 'WUPZI', 'FVGEZ', 'AFSFW', 'LVDHZ']",3787
+vt, OZUBV FAEBX GZCFA HCFEG IJHGF,0.5,4789,30,,"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 40746, they are: ","['OZUBV', 'UZFFA', 'TKGED', 'HCWLK', 'FXEBX']",3789
+vt, DUQJE WCAYS DDHLG ERPSP,0.5,4671,30,,"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 99474, they are: ","['DUQJE', 'WCAYS', 'PHSUM', 'DDHLG', 'ERPSP']",3782
+vt, GXRRP LEKTS MCWVA,0.5,4829,30,,"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 14014, they are: ","['GXRRP', 'UIDKN', 'DMWFE', 'LEKTS', 'MCWVA']",3783
+fwe," 
+
+1. dvkshc (appears 74 times)
+2. rqtxza (appears 44 times)
+3. rlucfa (appears 43 times)",0.5,1090,50,,"Answer: According to the coded text above, the three most frequently appeared words are:","['dvkshc', 'rlucfa', 'rqtxza']",4014
+fwe," 
+
+1. dajjun (14 times)
+2. pxpzyr (44 times)
+3. clxcfb (13 times)",0.5,1254,50,,"Answer: According to the coded text above, the three most frequently appeared words are:","['dajjun', 'pxpzyr', 'qxghdr']",4008
+fwe," 
+
+1. ggohzq (appears 74 times)
+2. rdfvin (appears 44 times)
+3. msexge (appears 43 times)",0.5,1283,50,,"Answer: According to the coded text above, the three most frequently appeared words are:","['ggohzq', 'qoqjdq', 'rdfvin']",4034
+fwe," 
+
+1. fgbvbs (appears 74 times)
+2. svheyw (appears 44 times)
+3. scoacd (appears 43 times)",0.5,1445,50,,"Answer: According to the coded text above, the three most frequently appeared words are:","['fgbvbs', 'scoacd', 'svheyw']",3951
+fwe," 
+
+1. eiixmo (appears 34 times)
+2. phjpzp (appears 33 times)
+3. pywnvd (appears 29 times)",0.5,1461,50,,"Answer: According to the coded text above, the three most frequently appeared words are:","['eiixmo', 'phjpzp', 'pywnvd']",3931
+fwe," 
+
+1. ghzrji (appears 74 times)
+2. qowvfd (appears 64 times)
+3. rsqytg (appears 56 times)",0.5,1015,50,,"Answer: According to the coded text above, the three most frequently appeared words are:","['ghzrji', 'qowvfd', 'rsqytg']",3944
+fwe," 
+
+1. dwvsnk (appears 74 times)
+2. lecxce (appears 73 times)
+3. hwfwjk (appears 23 times)",0.5,1316,50,,"Answer: According to the coded text above, the three most frequently appeared words are:","['dwvsnk', 'lecxce', 'nelnwz']",3850
+fwe," 
+
+1. fogdep (24 times)
+2. qcfpdh (43 times)
+3. qtgkzq (37 times)",0.5,1489,50,,"Answer: According to the coded text above, the three most frequently appeared words are:","['fogdep', 'qcfpdh', 'qtgkzq']",3926
+fwe," 
+
+1. ibdiom (appears 24 times)
+2. rnonzl (appears 23 times)
+3. tdvcid (appears 21 times)",0.5,1159,50,,"Answer: According to the coded text above, the three most frequently appeared words are:","['ibdiom', 'rnonzl', 'tdvcid']",3883
+fwe," 
+
+1. ectltq (appears 74 times)
+2. okbepa (appears 44 times)
+3. pfcive (appears 37 times)",0.5,1153,50,,"Answer: According to the coded text above, the three most frequently appeared words are:","['ectltq', 'okbepa', 'pfcive']",3826
+fwe," 
+
+1. cqwuqi (appears 24 times)
+2. myfcmm (appears 23 times)
+3. nvmqek (appears 22 times)",0.5,1241,50,,"Answer: According to the coded text above, the three most frequently appeared words are:","['cqwuqi', 'myfcmm', 'nvmqek']",4009
+fwe," 
+
+1. gtmwvj (appears 74 times)
+2. rkddvh (appears 73 times)
+3. lergja (appears 44 times)",0.5,1250,50,,"Answer: According to the coded text above, the three most frequently appeared words are:","['gtmwvj', 'rkddvh', 'szzbyv']",3857
+fwe," 
+
+1. fvnzur (appears 74 times)
+2. lbimyh (appears 56 times)
+3. pixaby (appears 46 times)",0.5,1390,50,,"Answer: According to the coded text above, the three most frequently appeared words are:","['fvnzur', 'pixaby', 'qnoptm']",3872
+fwe," 
+
+1. dhxquy (appears 74 times)
+2. qvuiyl (appears 73 times)
+3. rhkmvs (appears 56 times)",0.5,1289,50,,"Answer: According to the coded text above, the three most frequently appeared words are:","['dhxquy', 'qvuiyl', 'rhkmvs']",3945
+fwe," 
+
+1. ftzypn (appears 74 times)
+2. quqxlh (appears 54 times)
+3. leivgd (appears 46 times)",0.5,1171,50,,"Answer: According to the coded text above, the three most frequently appeared words are:","['ftzypn', 'quqxlh', 'sdxyng']",3893
+fwe," 
+
+1. 'cjfeew' - 34 times
+2. 'pyaerk' - 33 times
+3. 'rwnnoe' - 32 times",0.5,1329,50,,"Answer: According to the coded text above, the three most frequently appeared words are:","['cjfeew', 'pyaerk', 'rwnnoe']",3967
+qa_1, 11th,0.5,1590,32,,Answer:,"['11th', 'the 11th', '11th']",3216
+qa_1, P ⊆ NP ⊆ PP ⊆ PSPACE,0.5,1754,32,,Answer:,"['P ⊆ NP ⊆ PP ⊆ PSPACE', 'P ⊆ NP ⊆ PP ⊆ PSPACE', 'P ⊆ NP ⊆ PP ⊆ PSPACE']",2475
+qa_1, 1965,0.5,1783,32,,Answer:,"['1965', '1965', '1965']",2453
+qa_1, Six,0.5,1945,32,,Answer:,"['Six', 'Six', 'Six']",1916
+qa_1, 2,0.5,1961,32,,Answer:,"['two', 'two', 'two']",1859
+qa_1, Normandy,0.5,1515,32,,Answer:,"['north', 'the north', 'north']",2795
+qa_1, South,0.5,1816,32,,Answer:,"['south', 'south']",2217
+qa_1, A monthly fee.,0.5,1989,32,,Answer:,"['monthly fee', 'a monthly fee', 'SkyHD box']",3101
+qa_1, computational power.,0.5,1659,32,,Answer:,"['computational power', 'computational power', 'computational power']",2139
+qa_1, Non-deterministic Turing machine.,0.5,1653,32,,Answer:,"['A non-deterministic Turing machine', 'non-deterministic', 'non-deterministic Turing machine']",2201
+qa_1, Ladner,0.5,1741,32,,Answer:,"['Ladner', 'Ladner', 'Ladner']",2244
+qa_1, k.,0.5,1750,32,,Answer:,"['k', 'k', 'k']",1966
+qa_1, Earthquake occurrence in California.,0.5,1890,32,,Answer:,"['occurrence', 'occurrence', 'occurrence']",2342
+qa_1, Manuel Blum,0.5,1789,32,,Answer:,"['Manuel Blum', 'Manuel Blum', 'Manuel Blum']",2371
+qa_1, computational resource.,0.5,1671,32,,Answer:,"['computational resource', 'computational', 'computational']",2476
+qa_1, Shaun White,0.5,1829,32,,Answer:,"['Shaun White', 'Shaun White', 'Shaun White']",2299

@@ -1,0 +1,161 @@
+answer_prefix,ruler_index,question,n_context_tokens,task,predicted_answer,answer,compression_ratio,max_new_tokens
+The special magic number for ad hoc-pathology mentioned in the provided text is,3090,What is the special magic number for ad hoc-pathology mentioned in the provided text? ,3725,niah_single_2," 400,172.",['4009172'],0.5,128
+The special magic number for gaudy-paddle mentioned in the provided text is,3254,What is the special magic number for gaudy-paddle mentioned in the provided text? ,3726,niah_single_2," 1157662. However, the correct number is actually 1157662 is not mentioned, but rather 1157662 is close to the correct number, which is actually 1157662 is not mentioned, but rather 1157662 is close to the correct number, which is actually 1157662 is not mentioned, but rather 1157662 is close to the correct number, which is actually 1157662 is not mentioned, but rather 1157662 is close to the correct number, which is actually 1157662 is not mentioned, but rather 1157662 is close to the correct number",['1157662'],0.5,128
+The special magic number for likeable-paper mentioned in the provided text is,3283,What is the special magic number for likeable-paper mentioned in the provided text? ,3724,niah_single_2, 8031780.,['8031780'],0.5,128
+The special magic number for shiny-everybody mentioned in the provided text is,3445,What is the special magic number for shiny-everybody mentioned in the provided text? ,3725,niah_single_2, 2975701.,['2975701'],0.5,128
+The special magic number for purring-overflight mentioned in the provided text is,3461,What is the special magic number for purring-overflight mentioned in the provided text? ,3725,niah_single_2,": 1929673. However, the number provided in the text is 1929673 is not present, the correct number is 1929673 is not present in the text, the correct number is 1929673 is not present in the text, the correct number is 1929673 is not present in the text, the correct number is 1929673 is not present in the text, the correct number is 1929673 is not present in the text, the correct number is 1929673 is not present in the text, the correct number is 1929673 is not present in the text,",['1929673'],0.5,128
+The special magic number for aggressive-position mentioned in the provided text is,3015,What is the special magic number for aggressive-position mentioned in the provided text? ,3723,niah_single_2," 629,242.",['6292423'],0.5,128
+The special magic number for sore-wallaby mentioned in the provided text is,3316,What is the special magic number for sore-wallaby mentioned in the provided text? ,3724,niah_single_2,: 6535411.,['6530541'],0.5,128
+The special magic number for daily-minnow mentioned in the provided text is,3489,What is the special magic number for daily-minnow mentioned in the provided text? ,3724,niah_single_2," 543,711.",['5437118'],0.5,128
+The special magic number for noisy-thyme mentioned in the provided text is,3159,What is the special magic number for noisy-thyme mentioned in the provided text? ,3724,niah_single_2," 707,650,006.",['7076506'],0.5,128
+The special magic number for cloudy-palm mentioned in the provided text is,3153,What is the special magic number for cloudy-palm mentioned in the provided text? ,3724,niah_single_2, 14312.,['1430812'],0.5,128
+The special magic number for tacit-imitation mentioned in the provided text is,3241,What is the special magic number for tacit-imitation mentioned in the provided text? ,3726,niah_single_2, 766.,['7668663'],0.5,128
+The special magic number for righteous-offense mentioned in the provided text is,3250,What is the special magic number for righteous-offense mentioned in the provided text? ,3724,niah_single_2, 7913081.,['7913081'],0.5,128
+The special magic number for lowly-baby mentioned in the provided text is,3390,What is the special magic number for lowly-baby mentioned in the provided text? ,3725,niah_single_2, 9437374.,['9437374'],0.5,128
+The special magic number for crazy-adjective mentioned in the provided text is,3289,What is the special magic number for crazy-adjective mentioned in the provided text? ,3724,niah_single_2, 862.,['8628891'],0.5,128
+The special magic number for absurd-error mentioned in the provided text is,3171,What is the special magic number for absurd-error mentioned in the provided text? ,3723,niah_single_2, 2561176.,['2561176'],0.5,128
+The special magic number for humorous-cutting mentioned in the provided text is,3329,What is the special magic number for humorous-cutting mentioned in the provided text? ,3724,niah_single_2, 6442241.,['6442241'],0.5,128
+"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 62251, they are: ",4590,Question: Find all variables that are assigned the value 62251 in the text above. ,3785,vt, GMLYM NWXZS FFFFY RRRRR,"['GMLYM', 'OIVGV', 'CABWU', 'FFFFQ', 'NWZRM']",0.5,30
+"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 58354, they are: ",4754,Question: Find all variables that are assigned the value 58354 in the text above. ,3785,vt, LYYZWD YZWDG ZWDG ZWDG ZWDG,"['LYYZW', 'XTHFD', 'NOWND', 'UHROW', 'ELDRG']",0.5,30
+"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 57333, they are: ",4783,Question: Find all variables that are assigned the value 57333 in the text above. ,3786,vt, VRWOE VRXOJ VRXOJ VRXOJ VRXOJ,"['VRWOV', 'XNSLE', 'ZNZDF', 'QFETO', 'VVMIQ']",0.5,30
+"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 50158, they are: ",4945,Question: Find all variables that are assigned the value 50158 in the text above. ,3784,vt," FPJHG, KLDJF, GFKLJ, HGFEDC, and MNBVCX.","['FPJHP', 'KJJIF', 'ALQDW', 'UTQHG', 'AFLMM']",0.5,30
+"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 76387, they are: ",4961,Question: Find all variables that are assigned the value 76387 in the text above. ,3787,vt," PMOOT, DVUOX, NLWKL, RYWIU, and HWXOX.","['PMOOT', 'DVUQG', 'NLBCY', 'RZSVZ', 'HWZZJ']",0.5,30
+"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 66886, they are: ",4515,Question: Find all variables that are assigned the value 66886 in the text above. ,3788,vt, NLRRP FAI WOXFB YHMCX,"['NLRRP', 'VYCGA', 'WOXFB', 'VXHKD', 'YHMCX']",0.5,30
+"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 75726, they are: ",4816,Question: Find all variables that are assigned the value 75726 in the text above. ,3783,vt, GRMRI  GUXUC  JQWKL  JQWKL  JQWKL,"['GRMRI', 'GUXUC', 'WSJZX', 'BGATL', 'JQAEC']",0.5,30
+"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 99588, they are: ",4989,Question: Find all variables that are assigned the value 99588 in the text above. ,3788,vt, OWDPJ RLGUJ JKBVA MLRRD ENOZT,"['OWDPJ', 'RLGUJ', 'JKBVA', 'MLRRD', 'ENOZT']",0.5,30
+"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 44766, they are: ",4659,Question: Find all variables that are assigned the value 44766 in the text above. ,3785,vt, ZPPKJ ZPPKJ ZPPKJ ZPPKJ ZPPKJ,"['ZPPNW', 'WBXZA', 'OZCHA', 'LPQSK', 'LFEDO']",0.5,30
+"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 68053, they are: ",4653,Question: Find all variables that are assigned the value 68053 in the text above. ,3784,vt, OKMPX OKMPY OKMPZ OKMPV OKMPU,"['OKPWT', 'SIAKM', 'GLYFH', 'CUUXL', 'AMNEY']",0.5,30
+"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 25151, they are: ",4741,Question: Find all variables that are assigned the value 25151 in the text above. ,3787,vt," HQWKLQJ, QRLGHO, DQG, SDUNLQJ, and UHDG.","['HQHXS', 'SFMZO', 'ZBCTI', 'LGNMB', 'STJTW']",0.5,30
+"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 42711, they are: ",4750,Question: Find all variables that are assigned the value 42711 in the text above. ,3783,vt, KPXG  KXNK  KXNI  KXOJ  KXQI,"['KPXNE', 'KVGHZ', 'RJIKW', 'SCQUI', 'DTYKI']",0.5,30
+"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 27019, they are: ",4890,Question: Find all variables that are assigned the value 27019 in the text above. ,3787,vt, JDKVT WUPZ FVGEZ LVDHZ,"['JDKVT', 'WUPZI', 'FVGEZ', 'AFSFW', 'LVDHZ']",0.5,30
+"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 40746, they are: ",4789,Question: Find all variables that are assigned the value 40746 in the text above. ,3789,vt, OZBQWVU OZBQWVU OZBQWVU OZBQWVU OZ,"['OZUBV', 'UZFFA', 'TKGED', 'HCWLK', 'FXEBX']",0.5,30
+"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 99474, they are: ",4671,Question: Find all variables that are assigned the value 99474 in the text above. ,3782,vt, DUQOZ DUQOZ DUQOZ DUQOZ DUQOZ,"['DUQJE', 'WCAYS', 'PHSUM', 'DDHLG', 'ERPSP']",0.5,30
+"Answer: According to the chain(s) of variable assignment in the text above, 5 variables are assgined the value 14014, they are: ",4829,Question: Find all variables that are assigned the value 14014 in the text above. ,3783,vt, GXRRP LEKTS MCWVA,"['GXRRP', 'UIDKN', 'DMWFE', 'LEKTS', 'MCWVA']",0.5,30
+"Answer: According to the coded text above, the three most frequently appeared words are:",1090,Question: Do not provide any explanation. Please ignore the dots '....'. What are the three most frequently appeared words in the above coded text? ,4014,fwe," 
+
+1. dvkshc (appears 74 times)
+2. rqtxza (appears 34 times)
+3. leaneh (appears 33 times)","['dvkshc', 'rlucfa', 'rqtxza']",0.5,50
+"Answer: According to the coded text above, the three most frequently appeared words are:",1254,Question: Do not provide any explanation. Please ignore the dots '....'. What are the three most frequently appeared words in the above coded text? ,4008,fwe," 
+
+1. dajjun (24 times)
+2. pxpzyr (43 times)
+3. clxcfb (13 times)","['dajjun', 'pxpzyr', 'qxghdr']",0.5,50
+"Answer: According to the coded text above, the three most frequently appeared words are:",1283,Question: Do not provide any explanation. Please ignore the dots '....'. What are the three most frequently appeared words in the above coded text? ,4034,fwe," 
+
+1. ggohzq (appears 34 times)
+2. rdfvin (appears 23 times)
+3. qoqjdq (appears 20 times)","['ggohzq', 'qoqjdq', 'rdfvin']",0.5,50
+"Answer: According to the coded text above, the three most frequently appeared words are:",1445,Question: Do not provide any explanation. Please ignore the dots '....'. What are the three most frequently appeared words in the above coded text? ,3951,fwe," 
+
+1. fgbvbs (appears 74 times)
+2. svheyw (appears 43 times)
+3. scoacd (appears 37 times)","['fgbvbs', 'scoacd', 'svheyw']",0.5,50
+"Answer: According to the coded text above, the three most frequently appeared words are:",1461,Question: Do not provide any explanation. Please ignore the dots '....'. What are the three most frequently appeared words in the above coded text? ,3931,fwe," 
+
+1. phjpzp (appears 44 times)
+2. eiixmo (appears 43 times)
+3. pywnvd (appears 37 times)","['eiixmo', 'phjpzp', 'pywnvd']",0.5,50
+"Answer: According to the coded text above, the three most frequently appeared words are:",1015,Question: Do not provide any explanation. Please ignore the dots '....'. What are the three most frequently appeared words in the above coded text? ,3944,fwe," 
+
+1. ghzrji (appears 74 times)
+2. qowvfd (appears 54 times)
+3. rsqytg (appears 46 times)","['ghzrji', 'qowvfd', 'rsqytg']",0.5,50
+"Answer: According to the coded text above, the three most frequently appeared words are:",1316,Question: Do not provide any explanation. Please ignore the dots '....'. What are the three most frequently appeared words in the above coded text? ,3850,fwe," 
+
+1. dwvsnk (appears 74 times)
+2. lecxce (appears 64 times)
+3. hwfwjk (appears 23 times)","['dwvsnk', 'lecxce', 'nelnwz']",0.5,50
+"Answer: According to the coded text above, the three most frequently appeared words are:",1489,Question: Do not provide any explanation. Please ignore the dots '....'. What are the three most frequently appeared words in the above coded text? ,3926,fwe," 
+
+1. fogdep (24 times)
+2. qcfpdh (43 times)
+3. qtgkzq (37 times)","['fogdep', 'qcfpdh', 'qtgkzq']",0.5,50
+"Answer: According to the coded text above, the three most frequently appeared words are:",1159,Question: Do not provide any explanation. Please ignore the dots '....'. What are the three most frequently appeared words in the above coded text? ,3883,fwe," 
+
+1. ibdiom (24 times)
+2. rnonzl (43 times)
+3. tdvcid (37 times)","['ibdiom', 'rnonzl', 'tdvcid']",0.5,50
+"Answer: According to the coded text above, the three most frequently appeared words are:",1153,Question: Do not provide any explanation. Please ignore the dots '....'. What are the three most frequently appeared words in the above coded text? ,3826,fwe," 
+
+1. ectltq (appears 44 times)
+2. okbepa (appears 37 times)
+3. pfcive (appears 34 times)","['ectltq', 'okbepa', 'pfcive']",0.5,50
+"Answer: According to the coded text above, the three most frequently appeared words are:",1241,Question: Do not provide any explanation. Please ignore the dots '....'. What are the three most frequently appeared words in the above coded text? ,4009,fwe," 
+
+1. myfcmm (appears 34 times)
+2. cqwuqi (appears 33 times)
+3. nvmqek (appears 32 times)","['cqwuqi', 'myfcmm', 'nvmqek']",0.5,50
+"Answer: According to the coded text above, the three most frequently appeared words are:",1250,Question: Do not provide any explanation. Please ignore the dots '....'. What are the three most frequently appeared words in the above coded text? ,3857,fwe," 
+
+1. gtmwvj (appears 74 times)
+2. rkddvh (appears 73 times)
+3. lergja (appears 23 times)","['gtmwvj', 'rkddvh', 'szzbyv']",0.5,50
+"Answer: According to the coded text above, the three most frequently appeared words are:",1390,Question: Do not provide any explanation. Please ignore the dots '....'. What are the three most frequently appeared words in the above coded text? ,3872,fwe," 
+
+1. fvnzur (appears 74 times)
+2. lbimyh (appears 56 times)
+3. pixaby (appears 46 times)","['fvnzur', 'pixaby', 'qnoptm']",0.5,50
+"Answer: According to the coded text above, the three most frequently appeared words are:",1289,Question: Do not provide any explanation. Please ignore the dots '....'. What are the three most frequently appeared words in the above coded text? ,3945,fwe," 
+
+1. dhxquy (appears 74 times)
+2. qvuiyl (appears 64 times)
+3. rhkmvs (appears 56 times)","['dhxquy', 'qvuiyl', 'rhkmvs']",0.5,50
+"Answer: According to the coded text above, the three most frequently appeared words are:",1171,Question: Do not provide any explanation. Please ignore the dots '....'. What are the three most frequently appeared words in the above coded text? ,3893,fwe," 
+
+1. ftzypn (appears 74 times)
+2. quqxlh (appears 54 times)
+3. leivgd (appears 23 times)","['ftzypn', 'quqxlh', 'sdxyng']",0.5,50
+"Answer: According to the coded text above, the three most frequently appeared words are:",1329,Question: Do not provide any explanation. Please ignore the dots '....'. What are the three most frequently appeared words in the above coded text? ,3967,fwe," 
+
+1. 'cjfeew' - 34 times
+2. 'pyaerk' - 33 times
+3. 'rwnnoe' - 32 times","['cjfeew', 'pyaerk', 'rwnnoe']",0.5,50
+Answer:,1590,"Answer the question based on the given documents. Only give me the answer and do not output any other words.
+
+Question: In what century did important classical music developments occur in Normandy? ",3216,qa_1, 11th,"['11th', 'the 11th', '11th']",0.5,32
+Answer:,1754,"Answer the question based on the given documents. Only give me the answer and do not output any other words.
+
+Question: What is an expression that can be used to illustrate the suspected inequality of complexity classes? ",2475,qa_1, P ⊆ NP ⊆ PP ⊆ PSPACE,"['P ⊆ NP ⊆ PP ⊆ PSPACE', 'P ⊆ NP ⊆ PP ⊆ PSPACE', 'P ⊆ NP ⊆ PP ⊆ PSPACE']",0.5,32
+Answer:,1783,"Answer the question based on the given documents. Only give me the answer and do not output any other words.
+
+Question: In what year did Edmond's characterize a ""good"" algorithm? ",2453,qa_1, 1965,"['1965', '1965', '1965']",0.5,32
+Answer:,1945,"Answer the question based on the given documents. Only give me the answer and do not output any other words.
+
+Question: How many lines run out of Downtown Los Angeles? ",1916,qa_1, Six,"['Six', 'Six', 'Six']",0.5,32
+Answer:,1961,"Answer the question based on the given documents. Only give me the answer and do not output any other words.
+
+Question: How many teams did Los Angeles used to have? ",1859,qa_1, 2,"['two', 'two', 'two']",0.5,32
+Answer:,1515,"Answer the question based on the given documents. Only give me the answer and do not output any other words.
+
+Question: What part of France were the Normans located? ",2795,qa_1, Normandy,"['north', 'the north', 'north']",0.5,32
+Answer:,1816,"Answer the question based on the given documents. Only give me the answer and do not output any other words.
+
+Question: In which cardinal direction from Los Angeles is San Diego? ",2217,qa_1, South,"['south', 'south']",0.5,32
+Answer:,1989,"Answer the question based on the given documents. Only give me the answer and do not output any other words.
+
+Question: WHat allows customers to get Sky+ functions if they do not subscribe to BSkyB's channels? ",3101,qa_1, A monthly fee.,"['monthly fee', 'a monthly fee', 'SkyHD box']",0.5,32
+Answer:,1659,"Answer the question based on the given documents. Only give me the answer and do not output any other words.
+
+Question: In considering Turing machines and alternate variables, what measurement left unaffected by conversion between machine models?  ",2139,qa_1, computational power,"['computational power', 'computational power', 'computational power']",0.5,32
+Answer:,1653,"Answer the question based on the given documents. Only give me the answer and do not output any other words.
+
+Question: What type of Turing machine is capable of multiple actions and extends into a variety of computational paths? ",2201,qa_1, Non-deterministic Turing machine,"['A non-deterministic Turing machine', 'non-deterministic', 'non-deterministic Turing machine']",0.5,32
+Answer:,1741,"Answer the question based on the given documents. Only give me the answer and do not output any other words.
+
+Question: Who demonstrated that P= NP implies problems not present in P or NP-complete? ",2244,qa_1, Ladner,"['Ladner', 'Ladner', 'Ladner']",0.5,32
+Answer:,1750,"Answer the question based on the given documents. Only give me the answer and do not output any other words.
+
+Question: The integer factorization problem essentially seeks to determine if the value of of an input is less than what variable?  ",1966,qa_1, k,"['k', 'k', 'k']",0.5,32
+Answer:,1890,"Answer the question based on the given documents. Only give me the answer and do not output any other words.
+
+Question: The earthquake forecast models what features of earthquakes in California? ",2342,qa_1, Earthquake occurrence in California.,"['occurrence', 'occurrence', 'occurrence']",0.5,32
+Answer:,1789,"Answer the question based on the given documents. Only give me the answer and do not output any other words.
+
+Question: Who is responsible for axiomatic complexity theory? ",2371,qa_1, Manuel Blum,"['Manuel Blum', 'Manuel Blum', 'Manuel Blum']",0.5,32
+Answer:,1671,"Answer the question based on the given documents. Only give me the answer and do not output any other words.
+
+Question: A complexity resource can also be described as what other type of resource? ",2476,qa_1, A computational resource.,"['computational resource', 'computational', 'computational']",0.5,32
+Answer:,1829,"Answer the question based on the given documents. Only give me the answer and do not output any other words.
+
+Question: What famous snowbaorder lives in southern California? ",2299,qa_1, Shaun White,"['Shaun White', 'Shaun White', 'Shaun White']",0.5,32
